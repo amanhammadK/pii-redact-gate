@@ -1,0 +1,272 @@
+[
+  {
+    "patient_id": "P5000",
+    "age": 49,
+    "diagnosis": "Fracture",
+    "department": "Neurology",
+    "admission": "2024-02-01",
+    "discharge": "2024-02-01",
+    "readmitted": true
+  },
+  {
+    "patient_id": "P5001",
+    "age": 50,
+    "diagnosis": "Diabetes",
+    "department": "Oncology",
+    "admission": "2024-02-02",
+    "discharge": "2024-02-02",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5002",
+    "age": 50,
+    "diagnosis": "Diabetes",
+    "department": "Cardiology",
+    "admission": "2024-02-03",
+    "discharge": "2024-02-03",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5003",
+    "age": 85,
+    "diagnosis": "Hypertension",
+    "department": "Orthopedics",
+    "admission": "2024-02-04",
+    "discharge": "2024-02-04",
+    "readmitted": true
+  },
+  {
+    "patient_id": "P5004",
+    "age": 20,
+    "diagnosis": "Fracture",
+    "department": "Neurology",
+    "admission": "2024-02-05",
+    "discharge": "2024-02-05",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5005",
+    "age": 89,
+    "diagnosis": "Diabetes",
+    "department": "Pediatrics",
+    "admission": "2024-02-06",
+    "discharge": "2024-02-06",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5006",
+    "age": 76,
+    "diagnosis": "Hypertension",
+    "department": "Orthopedics",
+    "admission": "2024-02-07",
+    "discharge": "2024-02-07",
+    "readmitted": true
+  },
+  {
+    "patient_id": "P5007",
+    "age": 28,
+    "diagnosis": "Hypertension",
+    "department": "Oncology",
+    "admission": "2024-02-08",
+    "discharge": "2024-02-08",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5008",
+    "age": 17,
+    "diagnosis": "Diabetes",
+    "department": "Cardiology",
+    "admission": "2024-02-09",
+    "discharge": "2024-02-09",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5009",
+    "age": 19,
+    "diagnosis": "Migraine",
+    "department": "Cardiology",
+    "admission": "2024-02-10",
+    "discharge": "2024-02-10",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5010",
+    "age": 29,
+    "diagnosis": "Diabetes",
+    "department": "Cardiology",
+    "admission": "2024-02-11",
+    "discharge": "2024-02-11",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5011",
+    "age": 24,
+    "diagnosis": "Pneumonia",
+    "department": "Cardiology",
+    "admission": "2024-02-12",
+    "discharge": "2024-02-12",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5012",
+    "age": 19,
+    "diagnosis": "Hypertension",
+    "department": "Cardiology",
+    "admission": "2024-02-13",
+    "discharge": "2024-02-13",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5013",
+    "age": 85,
+    "diagnosis": "Pneumonia",
+    "department": "Orthopedics",
+    "admission": "2024-02-14",
+    "discharge": "2024-02-14",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5014",
+    "age": 11,
+    "diagnosis": "Migraine",
+    "department": "Cardiology",
+    "admission": "2024-02-15",
+    "discharge": "2024-02-15",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5015",
+    "age": 52,
+    "diagnosis": "Pneumonia",
+    "department": "Pediatrics",
+    "admission": "2024-02-16",
+    "discharge": "2024-02-16",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5016",
+    "age": 70,
+    "diagnosis": "Hypertension",
+    "department": "Cardiology",
+    "admission": "2024-02-17",
+    "discharge": "2024-02-17",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5017",
+    "age": 42,
+    "diagnosis": "Migraine",
+    "department": "Neurology",
+    "admission": "2024-02-18",
+    "discharge": "2024-02-18",
+    "readmitted": true
+  },
+  {
+    "patient_id": "P5018",
+    "age": 6,
+    "diagnosis": "Hypertension",
+    "department": "Neurology",
+    "admission": "2024-02-19",
+    "discharge": "2024-02-19",
+    "readmitted": true
+  },
+  {
+    "patient_id": "P5019",
+    "age": 53,
+    "diagnosis": "Hypertension",
+    "department": "Pediatrics",
+    "admission": "2024-02-20",
+    "discharge": "2024-02-20",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5020",
+    "age": 77,
+    "diagnosis": "Hypertension",
+    "department": "Neurology",
+    "admission": "2024-02-21",
+    "discharge": "2024-02-21",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5021",
+    "age": 47,
+    "diagnosis": "Pneumonia",
+    "department": "Orthopedics",
+    "admission": "2024-02-22",
+    "discharge": "2024-02-22",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5022",
+    "age": 11,
+    "diagnosis": "Fracture",
+    "department": "Pediatrics",
+    "admission": "2024-02-23",
+    "discharge": "2024-02-23",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5023",
+    "age": 88,
+    "diagnosis": "Migraine",
+    "department": "Oncology",
+    "admission": "2024-02-24",
+    "discharge": "2024-02-24",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5024",
+    "age": 42,
+    "diagnosis": "Diabetes",
+    "department": "Orthopedics",
+    "admission": "2024-02-25",
+    "discharge": "2024-02-25",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5025",
+    "age": 38,
+    "diagnosis": "Pneumonia",
+    "department": "Cardiology",
+    "admission": "2024-02-26",
+    "discharge": "2024-02-26",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5026",
+    "age": 22,
+    "diagnosis": "Migraine",
+    "department": "Cardiology",
+    "admission": "2024-02-27",
+    "discharge": "2024-02-27",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5027",
+    "age": 61,
+    "diagnosis": "Migraine",
+    "department": "Cardiology",
+    "admission": "2024-02-01",
+    "discharge": "2024-02-01",
+    "readmitted": true
+  },
+  {
+    "patient_id": "P5028",
+    "age": 71,
+    "diagnosis": "Diabetes",
+    "department": "Pediatrics",
+    "admission": "2024-02-02",
+    "discharge": "2024-02-02",
+    "readmitted": false
+  },
+  {
+    "patient_id": "P5029",
+    "age": 43,
+    "diagnosis": "Hypertension",
+    "department": "Neurology",
+    "admission": "2024-02-03",
+    "discharge": "2024-02-03",
+    "readmitted": false
+  }
+]
