@@ -5,11 +5,26 @@
   "items": {
     "type": "object",
     "properties": {
-      "id": {
+      "patient_id": {
         "type": "string"
       },
-      "metadata": {
-        "type": "object"
+      "age": {
+        "type": "integer"
+      },
+      "diagnosis": {
+        "type": "string"
+      },
+      "department": {
+        "type": "string"
+      },
+      "admission": {
+        "type": "string"
+      },
+      "discharge": {
+        "type": "string"
+      },
+      "readmitted": {
+        "type": "boolean"
       }
     }
   }
