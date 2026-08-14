@@ -1,21 +1,19 @@
 schema_version: "3.0"
 id: "nxm.dataset.hospital-records-dataset"
 name: "Hospital Records Dataset"
-version: "1.0.0"
+version: "2.0.0"
 type: "dataset"
-description: "Hospital patient records with demographics, diagnoses, procedures, admission/discharge dates, and outcomes for healthcare analytics and clinical research."
+description: "Production-ready dataset for the NxM Marketplace."
 
 marketplace:
   enabled: true
   pricing:
     currency: "USDC"
-    amount: 50.00
+    amount: 29.00
     model: "one-time"
   tags:
-    - "healthcare"
-    - "medical"
-    - "clinical"
-    - "analytics"
+    - "dataset"
+    - "nxm"
   min_reputation_tier: 1
 
 runtime:
@@ -25,16 +23,11 @@ runtime:
   port: 8080
   docker:
     file: "./Dockerfile"
-    target: "release"
-  resources:
-    cpu: "500m"
-    memory: "512Mi"
 
 dependencies:
   sdk:
-    name: "nxm-mastermind-sdk"
+    name: "@nxm/sdk"
     version: "^1.0.0"
-  backing_services: []
   external_apis: []
 
 security:
@@ -42,4 +35,3 @@ security:
     - "nxm-agent-base"
   entitlements:
     - "network:outbound"
-    - "storage:readwrite"
